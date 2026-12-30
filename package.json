@@ -50,7 +50,7 @@
     "oxlint": "^1.56.0",
     "rimraf": "^3.0.2",
     "rolldown": "^1.0.0-rc.10",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.11"
   },
   "dependencies": {
     "command-exists": "^1.2.9",
